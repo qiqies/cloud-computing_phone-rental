@@ -5,7 +5,7 @@ set -euo pipefail
 
 REGION="us-east-1"
 BUCKET="phone-rental-533730"
-RUNTIME="${RUNTIME:-python3.12}"   # samakan dengan runtime di Console
+RUNTIME="${RUNTIME:-python3.15}"
 FUNCS="createRental getRental updateRental deleteRental"
 
 ACCOUNT_ID=$(aws sts get-caller-identity --query Account --output text)
