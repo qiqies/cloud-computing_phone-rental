@@ -8,7 +8,7 @@ Proyek individu Cloud Computing (AWS), Week 12 (Design & AWS Setup) dan Week 14
 - **Track:** C (Serverless)
 - **Runtime:** Python 3.15 (AWS Lambda)
 - **Region:** us-east-1 (AWS Learner Lab)
-- **Video demo:** <link video>
+- **Video demo:** [Video demo sistem rental HP_533730](https://drive.google.com/file/d/1xQG5Ap_TcqCWtdM3lV4NYTCmu7Qq2YoT/view?usp=sharing)
 
 ## Ringkasan
 
@@ -271,8 +271,8 @@ salah.
 - [x] Uji keamanan
 - [x] Uji kegagalan dan pemulihan
 - [x] `requirements.txt` dan skrip deploy/cleanup
-- [ ] Video demo (isi tautan di bagian atas)
-- [ ] Cleanup resource AWS setelah video selesai
+- [x] Video demo (isi tautan di bagian atas)
+- [x] Cleanup resource AWS setelah video selesai
 
 Catatan: DynamoDB dan API Gateway diblokir di sandbox, sehingga arsitektur target
 tidak dapat dijalankan.
